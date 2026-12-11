@@ -1,4 +1,4 @@
-# UnFoldMart (`unfoldmart.com` & `unfoldmart.de`) — International SEO, AEO/GEO & Automation
+# UnFoldMart (`unfoldmart.com` & `unfoldmart.de`) - International SEO, AEO/GEO & Automation
 
 - **Target Markets:** India, Germany, Canada, and the Netherlands
 - **Focus Areas:** Agency growth, multilingual/German localization, AI search visibility (AEO/GEO), workflow automation, and SEO SME advisory
@@ -13,3 +13,12 @@
 - **398K** German GSC impressions
 - **101** AI-cited pages and **30** brand mentions on SEMrush AI Search (ChatGPT: 62 cited pages; Gemini: 31 cited pages; Google AI Mode: 24 cited pages; Google AI Overviews: 3 cited pages)
 - **SEMrush Germany (`DE`) snapshot (October 15, 2026):** **12** AI-cited pages, **324** organic keywords, and **+1,676%** traffic change shown in the report view
+
+## Proof
+![UnFoldMart Data](<../UnFoldMart Data.jpeg>)
+![UnFoldMart Top Pages](<../UnFoldMart Pages.jpeg>)
+![UnFoldMart Top Queries](<../UnFoldMart Queries.jpeg>)
+![UnFoldMart German Data](<../UnFoldMart German Data.jpeg>)
+![UnFoldMart German Pages](<../UnFoldMart German Pages.jpeg>)
+![UnFoldMart German Queries](<../UnFoldMart German Queries.jpeg>)
+![UnFoldMart German SEMrush](<UnFoldMart German Semrush.png>)
