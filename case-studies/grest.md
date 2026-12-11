@@ -13,3 +13,9 @@
 - Organic impressions increased from **2.9M → 7.55M** within six months
 - Average search position improved from **15.4 → 8.6** with **57+** top-three keyword rankings
 - Custom GSC property view shows **525K** clicks, **37.2M** impressions, **1.4%** CTR, and **6.8** average position
+
+## Proof
+![Grest GSC Performance](<../Grest GSC.jpeg>)
+![Grest Data](<../Grest Data.jpeg>)
+![Grest Top Pages](<../Grest Pages.jpeg>)
+![Grest Top Queries](<../Grest Queries.jepg>)
