@@ -1,4 +1,4 @@
-# Grest (`grest.in`) — Refurbished Apple Products E-Commerce SEO
+# Grest (`grest.in`) - Refurbished Apple Products E-Commerce SEO
 
 - **Target Market:** India
 - **Business Model:** Refurbished Apple devices e-commerce (competing against established players such as Cashify)
